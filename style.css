@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&family=Carlito:wght@400;700&display=swap");
+
 :root {
   --black: #111418;
   --navy: #14284b;
@@ -5,15 +7,19 @@
   --light: #f1f2f4;
   --rule: #d3d6db;
   --white: #ffffff;
+  --body-font: Aptos, Calibri, Carlito, "Segoe UI", Helvetica, Arial, sans-serif;
+  --head-font: Cambria, Caladea, Georgia, "Times New Roman", serif;
 }
 
 * { box-sizing: border-box; }
+
+html { overflow-y: scroll; }
 
 body {
   margin: 0;
   background: var(--white);
   color: var(--black);
-  font-family: Aptos, Calibri, Carlito, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-family: var(--body-font);
   font-size: 1.05rem;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -26,14 +32,19 @@ nav {
   align-items: center;
   gap: 1.25rem;
   padding: 1.1rem 2rem;
+  padding-left: max(2rem, calc((100% - 720px) / 2 + 2rem));
   background: var(--navy);
+  font-family: var(--body-font);
+  font-size: 0.95rem;
+  line-height: 1.65;
 }
 nav a {
   color: var(--white);
-  text-decoration: none;
-  font-weight: 700;
+  font-family: var(--body-font);
   font-size: 0.95rem;
+  font-weight: 700;
   letter-spacing: 0.03em;
+  text-decoration: none;
   padding-bottom: 2px;
   border-bottom: 2px solid transparent;
 }
@@ -53,10 +64,11 @@ main {
 }
 
 h1 {
-  font-family: "Times New Roman", Times, Tinos, serif;
+  font-family: var(--head-font);
   font-weight: 700;
   font-size: clamp(2.2rem, 5vw, 3rem);
   line-height: 1.1;
+  letter-spacing: 0.005em;
   color: var(--navy);
   margin: 0 0 0.4rem;
 }
@@ -70,7 +82,7 @@ h1 {
 section { margin-bottom: 2.75rem; }
 
 h2 {
-  font-family: "Times New Roman", Times, Tinos, serif;
+  font-family: var(--head-font);
   font-weight: 700;
   font-size: 1.45rem;
   color: var(--black);
@@ -112,7 +124,7 @@ ul.project-list > li {
 ul.project-list > li:last-child { margin-bottom: 0; }
 
 .project-title {
-  font-family: "Times New Roman", Times, Tinos, serif;
+  font-family: var(--head-font);
   font-weight: 700;
   font-size: 1.3rem;
   line-height: 1.25;
