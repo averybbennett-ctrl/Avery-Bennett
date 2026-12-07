@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&family=Carlito:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Carlito:wght@400;700&display=swap");
 
 :root {
   --black: #111418;
@@ -8,7 +8,7 @@
   --rule: #d3d6db;
   --white: #ffffff;
   --body-font: Aptos, Calibri, Carlito, "Segoe UI", Helvetica, Arial, sans-serif;
-  --head-font: Cambria, Caladea, Georgia, "Times New Roman", serif;
+  --head-font: Jost, "Segoe UI", Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -22,6 +22,7 @@ body {
   font-family: var(--body-font);
   font-size: 1.05rem;
   line-height: 1.65;
+  text-align: left;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -32,7 +33,6 @@ nav {
   align-items: center;
   gap: 1.25rem;
   padding: 1.1rem 2rem;
-  padding-left: max(2rem, calc((100% - 720px) / 2 + 2rem));
   background: var(--navy);
   font-family: var(--body-font);
   font-size: 0.95rem;
@@ -52,8 +52,8 @@ nav a:hover, nav a:focus-visible { border-color: var(--white); }
 nav .sep { color: rgba(255,255,255,0.4); }
 
 main {
-  max-width: 720px;
-  margin: 0 auto;
+  max-width: 760px;
+  margin: 0;
   padding: 4rem 2rem 5rem;
 }
 
@@ -65,12 +65,13 @@ main {
 
 h1 {
   font-family: var(--head-font);
-  font-weight: 700;
-  font-size: clamp(2.2rem, 5vw, 3rem);
-  line-height: 1.1;
-  letter-spacing: 0.005em;
+  font-weight: 500;
+  font-size: clamp(2.2rem, 6vw, 3.2rem);
+  line-height: 1.05;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--navy);
-  margin: 0 0 0.4rem;
+  margin: 0 0 0.6rem;
 }
 
 .role {
@@ -83,11 +84,13 @@ section { margin-bottom: 2.75rem; }
 
 h2 {
   font-family: var(--head-font);
-  font-weight: 700;
-  font-size: 1.45rem;
+  font-weight: 500;
+  font-size: 1.2rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
   color: var(--black);
   margin: 0 0 1rem;
-  padding-bottom: 0.4rem;
+  padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--black);
 }
 
@@ -125,11 +128,12 @@ ul.project-list > li:last-child { margin-bottom: 0; }
 
 .project-title {
   font-family: var(--head-font);
-  font-weight: 700;
+  font-weight: 600;
   font-size: 1.3rem;
   line-height: 1.25;
+  letter-spacing: 0.01em;
   color: var(--black);
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.4rem;
 }
 
 .project-title + a {
