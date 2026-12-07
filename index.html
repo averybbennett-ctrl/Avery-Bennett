@@ -6,21 +6,24 @@
 <title>Avery Bennett — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #262524;
-    --paper: #faf8f5;
-    --muted: #6f6a63;
-    --rule: rgba(38,37,36,0.2);
+    --ink: #2b2a33;
+    --paper: #fbfaf8;
+    --muted: #6b6877;
+    --rule: rgba(43,42,51,0.14);
+    --accent: #3f6f6a;
   }
+
+  * { box-sizing: border-box; }
 
   body {
     margin: 0;
     background: var(--paper);
     color: var(--ink);
-    font-family: "Work Sans", "Segoe UI", Helvetica, Arial, sans-serif;
-    line-height: 1.6;
+    font-family: "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
   }
 
@@ -34,73 +37,70 @@
   nav a {
     color: var(--ink);
     text-decoration: none;
-    font-weight: 600;
-    font-size: 0.85rem;
-    letter-spacing: 0.04em;
+    font-weight: 500;
+    font-size: 0.9rem;
   }
-  nav a:hover, nav a:focus-visible { color: var(--muted); }
+  nav a:hover, nav a:focus-visible { color: var(--accent); }
   nav .sep { color: var(--rule); }
 
   main {
-    max-width: 640px;
+    max-width: 680px;
     margin: 0 auto;
-    padding: 4.5rem 2rem 5rem;
+    padding: 4rem 2rem 5rem;
   }
 
   .masthead {
-    margin-bottom: 3.5rem;
-    padding-bottom: 1.5rem;
-    border-bottom: 3px double var(--ink);
+    margin-bottom: 3rem;
+    padding-bottom: 1.75rem;
+    border-bottom: 3px solid var(--accent);
   }
 
   h1 {
-    font-family: "Bodoni Moda", Georgia, serif;
-    font-weight: 700;
-    font-size: clamp(2.2rem, 5vw, 3rem);
-    line-height: 0.98;
-    margin: 0 0 0.6rem;
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5vw, 2.8rem);
+    line-height: 1.1;
+    margin: 0 0 0.5rem;
     letter-spacing: -0.01em;
   }
 
   .role {
-    font-family: "Bodoni Moda", Georgia, serif;
-    font-style: italic;
     font-weight: 500;
-    color: var(--muted);
-    font-size: 1.15rem;
+    color: var(--accent);
+    font-size: 1.05rem;
     margin: 0;
   }
 
   section { margin-bottom: 2.75rem; }
 
   h2 {
-    font-family: "Bodoni Moda", Georgia, serif;
+    font-family: "Fraunces", Georgia, serif;
     font-weight: 600;
-    font-size: 1.4rem;
-    margin: 0 0 0.85rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid var(--ink);
+    font-size: 1.35rem;
+    margin: 0 0 0.9rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
   }
 
-  section p { margin: 0; font-size: 1.05rem; }
+  section p { margin: 0; font-size: 1.02rem; }
 
-  .degree { font-weight: 600; font-size: 1.15rem; margin: 0 0 0.35rem; }
+  .degree { font-weight: 600; font-size: 1.1rem; margin: 0 0 0.35rem; }
   .degree-detail { font-weight: 400; color: var(--muted); margin: 0; }
 
   ul.contact { list-style: none; margin: 0; padding: 0; }
   ul.contact li {
     font-weight: 500;
-    font-size: 1.05rem;
+    font-size: 1.02rem;
     padding: 0.6rem 0;
     border-bottom: 1px solid var(--rule);
   }
   ul.contact li:last-child { border-bottom: none; }
   ul.contact a {
-    color: var(--ink);
+    color: var(--accent);
     text-decoration: none;
-    border-bottom: 1px solid var(--ink);
+    border-bottom: 1px solid transparent;
   }
-  ul.contact a:hover, ul.contact a:focus-visible { color: var(--muted); border-color: var(--muted); }
+  ul.contact a:hover, ul.contact a:focus-visible { border-color: var(--accent); }
 </style>
 </head>
 <body>
