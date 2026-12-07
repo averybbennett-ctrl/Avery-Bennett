@@ -1,10 +1,11 @@
 :root {
-  --ink: #2b2a33;
-  --paper: #fbfaf8;
-  --muted: #6b6877;
-  --rule: rgba(43,42,51,0.14);
-  --accent: #3f6f6a;        /* muted teal */
-  --accent-soft: #e6efed;
+  --navy: #1f3557;
+  --ink: #26324a;
+  --paper: #ffffff;
+  --tint: #f3f6fb;
+  --muted: #647089;
+  --rule: #dde3ee;
+  --accent: #e07a5f;
 }
 
 * { box-sizing: border-box; }
@@ -13,7 +14,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+  font-family: "DM Sans", "Segoe UI", Helvetica, Arial, sans-serif;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
@@ -22,43 +23,44 @@ nav {
   display: flex;
   align-items: center;
   gap: 1.25rem;
-  padding: 1.5rem 2rem;
-  border-bottom: 1px solid var(--rule);
+  padding: 1.25rem 2rem;
+  background: var(--navy);
 }
 nav a {
-  color: var(--ink);
+  color: #fff;
   text-decoration: none;
   font-weight: 500;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
 }
-nav a:hover, nav a:focus-visible { color: var(--accent); }
-nav .sep { color: var(--rule); }
+nav a:hover, nav a:focus-visible { border-color: var(--accent); }
+nav .sep { color: rgba(255,255,255,0.35); }
 
 main {
-  max-width: 680px;
+  max-width: 700px;
   margin: 0 auto;
   padding: 4rem 2rem 5rem;
 }
 
 .masthead {
   margin-bottom: 3rem;
-  padding-bottom: 1.75rem;
-  border-bottom: 3px solid var(--accent);
+  padding-bottom: 1.5rem;
+  border-bottom: 4px solid var(--accent);
 }
 
 h1 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-weight: 600;
-  font-size: clamp(2.1rem, 5vw, 2.8rem);
+  font-size: clamp(2.1rem, 5vw, 2.9rem);
   line-height: 1.1;
+  color: var(--navy);
   margin: 0 0 0.5rem;
-  letter-spacing: -0.01em;
 }
 
 .role {
-  font-family: "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+  color: var(--muted);
   font-weight: 500;
-  color: var(--accent);
   font-size: 1.05rem;
   margin: 0;
 }
@@ -66,82 +68,65 @@ h1 {
 section { margin-bottom: 2.75rem; }
 
 h2 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-weight: 600;
   font-size: 1.35rem;
-  margin: 0 0 0.9rem;
-  padding-bottom: 0.4rem;
+  color: var(--navy);
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--rule);
 }
 
-section p { margin: 0; font-size: 1.02rem; }
+section p { margin: 0; font-size: 1.03rem; }
 
-.degree { font-weight: 600; font-size: 1.1rem; margin: 0 0 0.35rem; }
+.degree { font-weight: 600; font-size: 1.1rem; color: var(--navy); margin: 0 0 0.35rem; }
 .degree-detail { font-weight: 400; color: var(--muted); margin: 0; }
 
-/* Simple contact-style link lists (used on index.html and links.html) */
+a { color: var(--navy); }
+
 ul.contact { list-style: none; margin: 0; padding: 0; }
 ul.contact li {
   font-weight: 500;
-  font-size: 1.02rem;
-  padding: 0.6rem 0;
+  padding: 0.65rem 0;
   border-bottom: 1px solid var(--rule);
 }
 ul.contact li:last-child { border-bottom: none; }
 ul.contact a {
-  color: var(--accent);
+  color: var(--navy);
   text-decoration: none;
-  border-bottom: 1px solid transparent;
+  border-bottom: 2px solid var(--accent);
 }
-ul.contact a:hover, ul.contact a:focus-visible { border-color: var(--accent); }
+ul.contact a:hover, ul.contact a:focus-visible { background: var(--tint); }
 
-/* Project list (used on projects.html) */
+/* Projects page */
 ul.project-list { list-style: none; margin: 0; padding: 0; }
 ul.project-list > li {
   margin-bottom: 1.5rem;
   padding: 1.5rem;
-  background: #fff;
-  border: 1px solid var(--rule);
-  border-radius: 10px;
+  background: var(--tint);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
 }
 ul.project-list > li:last-child { margin-bottom: 0; }
 
 .project-title {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-weight: 600;
   font-size: 1.25rem;
+  color: var(--navy);
   margin-bottom: 0.25rem;
 }
-
 .project-title + a {
-  color: var(--accent);
+  color: var(--navy);
   text-decoration: none;
-  border-bottom: 1px solid transparent;
+  border-bottom: 2px solid var(--accent);
   font-size: 0.98rem;
 }
-.project-title + a:hover,
-.project-title + a:focus-visible { border-color: var(--accent); }
+.project-title + a:hover, .project-title + a:focus-visible { background: #fff; }
 
-ul.project-list ul {
-  list-style: disc;
-  margin: 0.9rem 0 0;
-  padding-left: 1.25rem;
-}
-ul.project-list ul li {
-  font-size: 0.98rem;
-  margin-bottom: 0.4rem;
-  color: var(--ink);
-}
-ul.project-list ul li::marker { color: var(--accent); }
+ul.project-list ul { list-style: disc; margin: 0.9rem 0 0; padding-left: 1.25rem; }
+ul.project-list ul li { font-size: 0.98rem; margin-bottom: 0.4rem; }
+ul.project-list ul li::marker, ul.plain-list li::marker { color: var(--accent); }
 
-/* Plain in-progress list (used on projects.html, "Current Projects") */
-ul.plain-list {
-  list-style: disc;
-  margin: 0;
-  padding-left: 1.25rem;
-}
-ul.plain-list li {
-  font-size: 1.02rem;
-  margin-bottom: 0.5rem;
-}
-ul.plain-list li::marker { color: var(--accent); }
+ul.plain-list { list-style: disc; margin: 0; padding-left: 1.25rem; }
+ul.plain-list li { font-size: 1.03rem; margin-bottom: 0.5rem; }
