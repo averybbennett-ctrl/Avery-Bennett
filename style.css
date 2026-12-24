@@ -1,3 +1,4 @@
+
 @import url("https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Carlito:wght@400;700&family=Playfair+Display:wght@600&display=swap");
 
 :root {
@@ -33,7 +34,7 @@ nav {
   align-items: center;
   gap: 1.25rem;
   padding: 1.1rem 2rem;
-  background: var(--navy);
+  background: #4A5885;
   font-family: var(--body-font);
   font-size: 0.95rem;
   line-height: 1.65;
