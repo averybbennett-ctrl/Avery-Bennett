@@ -162,7 +162,7 @@ body { overflow-x: clip; }
   margin: 0 calc(50% - 50vw) 2.5rem;
   padding: 1.75rem max(1.5rem, calc(50vw - 448px)) 1.5rem;
   background: #2f3135;
-  border-bottom: 8px solid #14213d;
+border-bottom: 8px solid #f0ede7;
 }
 main { padding-top: 0; }
 .masthead .role { font-size: 1.1rem; color: var(--stone); }
