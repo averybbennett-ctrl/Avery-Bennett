@@ -1,12 +1,11 @@
-
 @import url("https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Carlito:wght@400;700&family=Playfair+Display:wght@600&display=swap");
 
 :root {
-  --black: #111418;
-  --navy: #14284b;
-  --grey: #5b6270;
-  --light: #f1f2f4;
-  --rule: #d3d6db;
+  --black: #1b1d1c;
+  --navy: #1f4d3f;   /* accent colour (pine green) */
+  --grey: #5c635f;
+  --light: #f3f5f3;
+  --rule: #d8ddd9;
   --white: #ffffff;
   --body-font: Aptos, Calibri, Carlito, "Segoe UI", Helvetica, Arial, sans-serif;
   --head-font: Jost, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -34,7 +33,7 @@ nav {
   align-items: center;
   gap: 1.25rem;
   padding: 1.1rem 2rem;
-  background: #4A5885;
+  background: var(--navy);
   font-family: var(--body-font);
   font-size: 0.95rem;
   line-height: 1.65;
@@ -77,7 +76,7 @@ h1 {
 .masthead h1 {
   font-family: "Playfair Display", Georgia, serif;
   font-weight: 600;
-  color: #4A5885;
+  color: var(--navy);
 }
 
 .role {
