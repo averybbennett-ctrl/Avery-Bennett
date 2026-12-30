@@ -1,16 +1,17 @@
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;600;700&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Manrope:wght@400;600;700&display=swap");
 
 :root {
-  --ink: #141113;
-  --black: #141113;
-  --mauve: #a4506c;
-  --stone: #e8e4de;
-  --grey: #615d59;
-  --paper: #f5f3ef;
-  --rule: #dbd6cf;
+  --ink: #111318;
+  --black: #111318;
+  --accent: #54509a;
+  --stone: #e6e9f0;
+  --grey: #555b66;
+  --paper: #f5f7fa;
+  --rule: #d5d9e2;
   --white: #ffffff;
   --body-font: Manrope, "Segoe UI", Helvetica, Arial, sans-serif;
-  --head-font: Fraunces, Georgia, serif;
+  --head-font: "Bodoni Moda", Georgia, serif;
 }
 
 * { box-sizing: border-box; }
@@ -30,6 +31,7 @@ a { color: var(--black); }
 
 /* Navigation */
 nav {
+  width: 100%;
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
@@ -41,7 +43,7 @@ nav {
 }
 nav a {
   padding: 0.35rem 0.9rem;
-  border-radius: 999px;
+  border-radius: 0;
   font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
@@ -58,11 +60,11 @@ main {
 /* Masthead: black panel, big confident name */
 .masthead {
   display: block;
-  margin-bottom: 4rem;
-  padding: 5rem 3rem 3rem;
+  margin-bottom: 2.5rem;
+  padding: 1.5rem 2rem 1.25rem;
   background: var(--ink);
-  border-bottom: 6px solid var(--mauve);
-  border-radius: 2rem;
+  border-bottom: 4px solid var(--accent);
+  border-radius: 0;
 }
 h1 {
   margin: 0 0 0.75rem;
@@ -73,7 +75,7 @@ h1 {
   letter-spacing: -0.02em;
   color: var(--black);
 }
-.masthead h1 { color: var(--paper); font-size: clamp(3rem, 10vw, 5.75rem); }
+.masthead h1 { color: var(--paper); font-size: clamp(2rem, 5vw, 2.75rem); }
 .role { margin: 0; font-size: 1.15rem; color: var(--grey); }
 .masthead .role { color: var(--stone); }
 
@@ -94,10 +96,10 @@ section.masthead { display: block; border-top: none; }
 h2 {
   margin: 0 0 1rem;
   font-family: var(--head-font);
-  font-weight: 400;
+  font-weight: 500;
   font-size: 1.6rem;
   line-height: 1.25;
-  color: var(--mauve);
+  color: var(--accent);
 }
 section p { margin: 0; }
 
@@ -113,12 +115,12 @@ ul.contact li:last-child { border-bottom: none; }
 ul.contact a, .project-title + a {
   font-weight: 700;
   text-decoration: underline;
-  text-decoration-color: var(--mauve);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 1.5px;
   text-underline-offset: 5px;
 }
 ul.contact a:hover, ul.contact a:focus-visible,
-.project-title + a:hover, .project-title + a:focus-visible { color: var(--mauve); }
+.project-title + a:hover, .project-title + a:focus-visible { color: var(--accent); }
 
 /* Projects */
 ul.project-list { list-style: none; margin: 0; padding: 0; }
@@ -127,7 +129,7 @@ ul.project-list > li {
   padding: 1.75rem 2rem;
   background: var(--white);
   border: 1.5px solid var(--ink);
-  border-radius: 1.25rem;
+  border-radius: 0;
 }
 ul.project-list > li:last-child { margin-bottom: 0; }
 
@@ -141,12 +143,12 @@ ul.project-list > li:last-child { margin-bottom: 0; }
 }
 ul.project-list ul { list-style: disc; margin: 0.9rem 0 0; padding-left: 1.25rem; }
 ul.project-list ul li { margin-bottom: 0.4rem; }
-ul.project-list ul li::marker { color: var(--mauve); }
+ul.project-list ul li::marker { color: var(--accent); }
 
 @media (max-width: 700px) {
-  nav { justify-content: flex-start; padding: 1rem 1.25rem 0; }
+  nav { justify-content: flex-end; padding: 1rem 1.25rem 0; }
   main { padding: 1rem 1.25rem 4rem; }
-  .masthead { padding: 3.5rem 1.5rem 2rem; border-radius: 1.5rem; }
+  .masthead { padding: 1.25rem 1.25rem 1rem; border-radius: 0; }
   section { grid-template-columns: minmax(0, 1fr); }
   section > *, section > h2 { grid-column: 1; grid-row: auto; }
 }
