@@ -1,14 +1,13 @@
-
 @import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Manrope:wght@400;600;700&display=swap");
 
 :root {
   --ink: #111318;
   --black: #111318;
   --accent: #54509a;
-  --stone: #e6e9f0;
+  --stone: #e2e0de;
   --grey: #555b66;
-  --paper: #f5f7fa;
-  --rule: #d5d9e2;
+  --paper: #eeece9;
+  --rule: #d3d1d0;
   --white: #ffffff;
   --body-font: Manrope, "Segoe UI", Helvetica, Arial, sans-serif;
   --head-font: "Bodoni Moda", Georgia, serif;
@@ -61,7 +60,7 @@ main {
 .masthead {
   display: block;
   margin-bottom: 2.5rem;
-  padding: 1.5rem 2rem 1.25rem;
+  padding: 3.5rem 2.5rem 3rem;
   background: var(--ink);
   border-bottom: 4px solid var(--accent);
   border-radius: 0;
@@ -75,9 +74,9 @@ h1 {
   letter-spacing: -0.02em;
   color: var(--black);
 }
-.masthead h1 { color: var(--paper); font-size: clamp(2rem, 5vw, 2.75rem); }
+.masthead h1 { color: var(--paper); font-size: clamp(2.4rem, 6vw, 3.5rem); }
 .role { margin: 0; font-size: 1.15rem; color: var(--grey); }
-.masthead .role { color: var(--stone); }
+.masthead .role { font-size: 1.25rem; color: var(--stone); }
 
 /* Sections */
 section {
@@ -148,7 +147,12 @@ ul.project-list ul li::marker { color: var(--accent); }
 @media (max-width: 700px) {
   nav { justify-content: flex-end; padding: 1rem 1.25rem 0; }
   main { padding: 1rem 1.25rem 4rem; }
-  .masthead { padding: 1.25rem 1.25rem 1rem; border-radius: 0; }
+  .masthead { padding: 2.5rem 1.5rem 2rem; border-radius: 0; }
   section { grid-template-columns: minmax(0, 1fr); }
   section > *, section > h2 { grid-column: 1; grid-row: auto; }
 }
+
+/* Keep the menu in the top right corner */
+nav { width: 100%; max-width: none; margin: 0; justify-content: flex-end !important; text-align: right; }
+nav > * :is(ul, ol), nav > :is(ul, ol) { display: flex; justify-content: flex-end; margin: 0; padding: 0; list-style: none; }
+nav > :first-child { margin-left: auto; }
